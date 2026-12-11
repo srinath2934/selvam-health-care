@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selvam-health-care.onrender.com/sitemap.xml
